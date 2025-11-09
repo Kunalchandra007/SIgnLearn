@@ -40,8 +40,8 @@ Watch the demo video here: [Sign Language Recognition Demo]
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/sudiptasarkar011/sign-language.git
-cd sign-language
+git clone https://github.com/Kunalchandra007/SIgnLearn.git
+cd SIgnLearn
 ```
 
 2. **Create virtual environment**
@@ -135,8 +135,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📧 Contact
 
 **Kunal**
-- GitHub: [@sudiptasarkar011](https://github.com/sudiptasarkar011)
-- Email: sudiptasarkar.1108@gmail.com
+- GitHub: [@Kunalchandra007](https://github.com/Kunalchandra007)
+- Email: kunalworkrelated@gmail.com
 
 ---
 

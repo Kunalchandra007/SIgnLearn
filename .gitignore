@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large model files
+*.keras
+*.h5
+*.npz
+*.npy
+
+# Test datasets
+custom_test/
+asl_alphabet_train/
+asl-alphabet-test/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
